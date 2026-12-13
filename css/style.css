@@ -148,6 +148,7 @@ h1,h2,h3,h4{line-height:1.25;color:var(--navy);font-weight:700}
 /* mission */
 .mv-grid{display:grid;grid-template-columns:5fr 7fr;gap:50px;align-items:center}
 .mv-img img{border-radius:var(--radius);width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--shadow)}
+img[src$="/mission.jpg"]{object-position:top}
 .tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
 .tabs button{background:#fff;border:2px solid var(--line);color:var(--navy);font-family:inherit;font-weight:700;font-size:15px;padding:11px 26px;border-radius:var(--radius);cursor:pointer;transition:.25s}
 .tabs button.on,.tabs button:hover{background:var(--navy);border-color:var(--navy);color:#fff}
